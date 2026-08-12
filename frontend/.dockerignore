@@ -1,0 +1,24 @@
+# Dependencies (will be installed again in container)
+node_modules/
+
+# Build output (will be created again in container)
+dist/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env
+.env
+.env.local
+.env.*.local

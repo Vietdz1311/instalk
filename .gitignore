@@ -1,0 +1,12 @@
+# Environment secrets — KHÔNG commit lên git
+.env
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
